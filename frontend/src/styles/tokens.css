@@ -1,0 +1,56 @@
+:root {
+  /* Core Palette */
+  --bg-canvas: #F8F2EA;
+  --bg-rail: #F4EDE4;
+  --bg-panel: #EFE6DC;
+  --bg-panel-soft: #F3ECE3;
+  --bg-sage: #E5E6D7;
+  --bg-pill-positive: #D1D9BA;
+  --bg-white-tint: rgba(248, 242, 234, 0.9);
+
+  /* Ink & Borders */
+  --ink-primary: #211910;
+  --ink-secondary: #43372C;
+  --ink-muted: #62574D;
+  --ink-olive: #46532F;
+  --ink-on-rust: #FFFFFF;
+  --accent-rust: #9A4526;
+  --accent-rust-border: #83381D;
+  --rule: #DED3C7;
+  --rule-strong: #CEBFB0;
+  --rule-sage: #CFD3BE;
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-ui: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Type Scale */
+  --text-hero-desktop: 64px;
+  --text-hero-tablet: 50px;
+  --text-hero-mobile: 38px;
+  --text-title-internal: 44px;
+  --text-title-internal-mobile: 34px;
+  --text-section: 26px;
+  --text-metric: 32px;
+  --text-body: 16px;
+  --text-nav: 15px;
+  --text-meta: 13px;
+  --text-eyebrow: 11px;
+
+  /* Spacing & Layout */
+  --rail-width: 224px;
+  --rail-width-tablet: 188px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+}

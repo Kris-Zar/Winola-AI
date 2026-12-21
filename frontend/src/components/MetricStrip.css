@@ -1,0 +1,60 @@
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background-color: var(--bg-panel);
+  border: 1px solid #E4D8CA;
+  border-radius: var(--radius-md);
+}
+
+.metric-cell {
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.metric-cell + .metric-cell {
+  border-left: 1px solid var(--rule);
+}
+
+.metric-label {
+  font-size: var(--text-meta);
+  font-weight: 400;
+  line-height: 18px;
+  color: var(--ink-muted);
+}
+
+.metric-value-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: var(--text-metric);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 639px) {
+  .metric-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-cell {
+    padding: 14px 18px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .metric-cell + .metric-cell {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+}

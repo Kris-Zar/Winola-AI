@@ -1,0 +1,132 @@
+/* Compact Dashboard Card */
+.creative-card-compact {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 1.42 / 1;
+  background-color: var(--bg-panel);
+}
+
+.creative-card-compact-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.creative-card-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(20, 15, 10, 0.84) 0%,
+    rgba(20, 15, 10, 0.28) 48%,
+    rgba(20, 15, 10, 0.08) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 14px;
+}
+
+.creative-card-top {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.creative-card-more-overlay {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.creative-card-overlay-title {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #FFFFFF;
+}
+
+.creative-card-overlay-meta {
+  font-size: 12.5px;
+  line-height: 17px;
+  color: rgba(248, 242, 234, 0.86);
+}
+
+/* Library Gallery Card */
+.creative-card-library {
+  background-color: var(--bg-panel-soft);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.creative-card-media-wrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--bg-panel);
+}
+
+.creative-card-library-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.creative-card-format-badge {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(248, 242, 234, 0.92);
+  color: var(--ink-primary);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.creative-card-body {
+  padding: 14px 16px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.creative-card-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.creative-card-title {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--ink-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.creative-card-more-muted {
+  flex-shrink: 0;
+  color: var(--ink-muted);
+}
+
+.creative-card-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--text-meta);
+  line-height: 18px;
+  color: var(--ink-muted);
+}

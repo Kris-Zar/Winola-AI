@@ -1,0 +1,38 @@
+.page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.page-heading-copy {
+  min-width: 0;
+  max-width: 680px;
+}
+
+.page-heading-copy .eyebrow {
+  margin-bottom: 10px;
+}
+
+.page-heading-subtitle {
+  margin-top: 10px;
+  font-size: var(--text-body);
+  line-height: 24px;
+  color: var(--ink-muted);
+}
+
+.page-heading-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1120px) {
+  .page-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+}
