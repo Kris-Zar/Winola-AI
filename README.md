@@ -1,10 +1,16 @@
 # Winola AI
 
-Warm editorial creative studio UI for producing ad concepts and reviewing Meta (Instagram & Facebook) campaign performance. Built with React, TypeScript, Vite, Lucide React, and locally bundled Newsreader and DM Sans fonts.
+Warm editorial creative studio UI prototype for designing ad concepts and exploring what campaign reporting could look like. Built with React, TypeScript, Vite, Lucide React, and locally bundled Newsreader and DM Sans fonts.
+
+## Preview
+
+[Open the dashboard](https://kris-zar.github.io/Winola-AI/) · [Banner preview](https://kris-zar.github.io/Winola-AI/create/banner/) · [Sample insights](https://kris-zar.github.io/Winola-AI/insights)
+
+This deployment is a static frontend preview. Navigation and direct routes work; the creative examples are prebuilt, and the dashboard and Insights metrics are sample data. It does not perform live AI generation, connect to Meta, or publish campaigns. No API key or sign-in is required to explore the preview.
 
 ## GitHub Pages
 
-- **Live Base URL:** `https://kris-zar.github.io/Winola-AI/`
+- **Live Base URL:** [kris-zar.github.io/Winola-AI](https://kris-zar.github.io/Winola-AI/)
 - **Workflow:** [deploy-pages.yml](.github/workflows/deploy-pages.yml) builds `frontend/` with `npm run build:pages` (`base=/Winola-AI/`) and deploys `frontend/dist` to GitHub Pages on every push to `main`.
 - Enable GitHub Pages in repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
